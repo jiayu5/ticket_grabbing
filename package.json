@@ -1,0 +1,16 @@
+{
+  "name": "ticket_grabbing",
+  "version": "1.0.0",
+  "description": "**目标**：自动抢购「连续包季 Lite」版，支持定时精准触发。",
+  "main": "grab.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}

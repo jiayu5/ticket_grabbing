@@ -1,0 +1,22 @@
+# 登录态文件（含 Cookie，禁止上传）
+auth.json
+
+# 截图结果
+grab-result-*.png
+grab-error-*.png
+
+# Node 依赖
+node_modules/
+
+# 日志
+*.log
+grab.log
+
+# Playwright 临时文件
+.playwright-cli/
+
+# 工作记忆
+.workbuddy/
+
+# macOS
+.DS_Store
